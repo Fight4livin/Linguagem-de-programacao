@@ -1,0 +1,3 @@
+nome:		volume:		apres:		tipo:		marca:		país:		fabricação:
+coca		200		lata		normal		coca cola		eua		11/11/1111
+guarana		200		lata		normal		guarana antartica		brasil		22/12/2222
